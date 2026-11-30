@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-30",
+  "time": "12:36",
+  "market_sentiment_score": 95,
+  "strategy": "적극매수",
+  "cash_ratio": "20~30%",
+  "watch_sectors": [
+    "반도체",
+    "IT하드웨어",
+    "전기차"
+  ],
+  "avoid_sectors": [],
+  "candidates": []
+}
