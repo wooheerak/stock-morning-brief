@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "time": "02:40",
+  "market_sentiment_score": 52,
+  "strategy": "보수적매수",
+  "cash_ratio": "40~50%",
+  "watch_sectors": [
+    "조선",
+    "철강",
+    "금융"
+  ],
+  "avoid_sectors": [
+    "반도체",
+    "이차전지"
+  ],
+  "candidates": []
+}
