@@ -1,18 +1,15 @@
 {
   "date": "2026-12-04",
-  "time": "06:39",
-  "market_sentiment_score": 62,
-  "strategy": "보수적매수",
-  "cash_ratio": "30~40%",
+  "time": "20:08",
+  "market_sentiment_score": 40,
+  "strategy": "위험관리",
+  "cash_ratio": "60% 이상",
   "watch_sectors": [
-    "반도체",
-    "철강금속",
-    "건설"
+    "반도체"
   ],
   "avoid_sectors": [
-    "방산",
-    "원전",
-    "화학"
+    "화학",
+    "소재"
   ],
   "candidates": []
 }
