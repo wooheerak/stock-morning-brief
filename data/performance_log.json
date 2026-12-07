@@ -850,5 +850,17 @@
     "perf_1d": 2.0,
     "perf_3d": -2.56,
     "perf_5d": 2.75
+  },
+  {
+    "date": "2026-12-07",
+    "type": "short",
+    "name": "카카오",
+    "code": "035720",
+    "signal": "관망",
+    "reason": "전일 소폭 반등했으나 거래량배율 0.6배로 유입 자금 부족",
+    "entry_close": null,
+    "perf_1d": null,
+    "perf_3d": null,
+    "perf_5d": null
   }
 ]
