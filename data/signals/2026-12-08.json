@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "time": "16:48",
+  "market_sentiment_score": 48,
+  "strategy": "보수적매수",
+  "cash_ratio": "40~50%",
+  "watch_sectors": [
+    "비철금속",
+    "귀금속"
+  ],
+  "avoid_sectors": [
+    "반도체",
+    "IT가전",
+    "자동차"
+  ],
+  "candidates": []
+}

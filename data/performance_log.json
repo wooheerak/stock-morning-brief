@@ -858,8 +858,8 @@
     "code": "035720",
     "signal": "관망",
     "reason": "전일 소폭 반등했으나 거래량배율 0.6배로 유입 자금 부족",
-    "entry_close": null,
-    "perf_1d": null,
+    "entry_close": 31250.0,
+    "perf_1d": 0.32,
     "perf_3d": null,
     "perf_5d": null
   }
