@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "time": "15:54",
+  "market_sentiment_score": 38,
+  "strategy": "위험관리",
+  "cash_ratio": "50% 이상",
+  "watch_sectors": [
+    "금융",
+    "보험"
+  ],
+  "avoid_sectors": [
+    "반도체",
+    "인터넷",
+    "자동차"
+  ],
+  "candidates": []
+}
