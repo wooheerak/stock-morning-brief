@@ -860,7 +860,7 @@
     "reason": "전일 소폭 반등했으나 거래량배율 0.6배로 유입 자금 부족",
     "entry_close": 31250.0,
     "perf_1d": 0.32,
-    "perf_3d": null,
+    "perf_3d": -2.56,
     "perf_5d": null
   }
 ]
