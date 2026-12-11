@@ -862,5 +862,17 @@
     "perf_1d": 0.32,
     "perf_3d": -2.56,
     "perf_5d": null
+  },
+  {
+    "date": "2026-12-11",
+    "type": "short",
+    "name": "네이버",
+    "code": "035420",
+    "signal": "관망",
+    "reason": "전일 -3.3% 하락 및 이동평균선 아래 약세 흐름",
+    "entry_close": null,
+    "perf_1d": null,
+    "perf_3d": null,
+    "perf_5d": null
   }
 ]
