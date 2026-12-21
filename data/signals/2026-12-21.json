@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "time": "10:25",
+  "market_sentiment_score": 67,
+  "strategy": "보수적매수",
+  "cash_ratio": "30~40%",
+  "watch_sectors": [
+    "AI반도체",
+    "신재생에너지",
+    "자동차"
+  ],
+  "avoid_sectors": [
+    "유통",
+    "화학",
+    "철강"
+  ],
+  "candidates": []
+}
