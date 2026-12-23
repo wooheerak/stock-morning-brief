@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-23",
+  "time": "11:40",
+  "market_sentiment_score": 42,
+  "strategy": "보수적매수",
+  "cash_ratio": "40~50%",
+  "watch_sectors": [
+    "정유",
+    "조선"
+  ],
+  "avoid_sectors": [
+    "바이오",
+    "게임"
+  ],
+  "candidates": []
+}
