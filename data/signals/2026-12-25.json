@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-25",
+  "time": "11:41",
+  "market_sentiment_score": 45,
+  "strategy": "관망",
+  "cash_ratio": "40~50%",
+  "watch_sectors": [
+    "AI반도체",
+    "정유",
+    "조선"
+  ],
+  "avoid_sectors": [
+    "2차전지",
+    "바이오",
+    "화학"
+  ],
+  "candidates": []
+}
